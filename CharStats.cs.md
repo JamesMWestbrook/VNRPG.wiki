@@ -28,6 +28,8 @@ public class CharStats
 }
 ```
 
-##Function
-###CStatsExt
+## Function
+
+### CStatsExt
+
 For cloning. 
