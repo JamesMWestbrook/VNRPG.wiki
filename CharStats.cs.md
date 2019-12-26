@@ -1,5 +1,5 @@
-placeholder
-`
+Base character stats
+```cs
 [System.Serializable]
 public class CharStats
 {
@@ -25,4 +25,5 @@ public class CharStats
     public float Solar = 1;
     public float Lunar = 1;
 
-}`
+}
+```
