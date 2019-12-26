@@ -1,1 +1,2 @@
-Placeholder text
+Contains multiple instances of [CharacterBase](https://github.com/JamesMWestbrook/VNRPG/wiki/CharacterBase.cs) for each character in game. 
+Later down the line may include functions for managing party, if those are not put in some sort of party manager. 
