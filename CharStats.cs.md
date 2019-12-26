@@ -1,5 +1,6 @@
 placeholder
-`[System.Serializable]
+`
+[System.Serializable]
 public class CharStats
 {
     public int HP = 50;
